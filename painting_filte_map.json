@@ -4734,6 +4734,21 @@
       "1": "painting/daiduo_2"
     }
   },
+  "daiduo_3": {
+    "key": "daiduo_3",
+    "res_list": {
+      "0": "painting/daiduo_3_tex",
+      "1": "painting/daiduo_3_rw_tex",
+      "2": "painting/daiduo_3_rw_hx_tex",
+      "3": "painting/daiduo_3_n_rw_tex",
+      "4": "painting/daiduo_3_n_rw_hx_tex",
+      "5": "painting/daiduo_3_n_hx",
+      "6": "painting/daiduo_3_n",
+      "7": "painting/daiduo_3_hx_tex",
+      "8": "painting/daiduo_3_hx",
+      "9": "painting/daiduo_3"
+    }
+  },
   "daiduo_idol": {
     "key": "daiduo_idol",
     "res_list": {
@@ -4838,6 +4853,23 @@
       "3": "painting/daofeng_7_n_rw_tex",
       "4": "painting/daofeng_7_n",
       "5": "painting/daofeng_7"
+    }
+  },
+  "daofeng_8": {
+    "key": "daofeng_8",
+    "res_list": {
+      "0": "painting/daofeng_8_tex",
+      "1": "painting/daofeng_8_rw_tex",
+      "2": "painting/daofeng_8_rw_hx_tex",
+      "3": "painting/daofeng_8_n_tex",
+      "4": "painting/daofeng_8_n_rw_tex",
+      "5": "painting/daofeng_8_n_rw_hx_tex",
+      "6": "painting/daofeng_8_n_hx_tex",
+      "7": "painting/daofeng_8_n_hx",
+      "8": "painting/daofeng_8_n",
+      "9": "painting/daofeng_8_hx_tex",
+      "10": "painting/daofeng_8_hx",
+      "11": "painting/daofeng_8"
     }
   },
   "daqinghuayu": {

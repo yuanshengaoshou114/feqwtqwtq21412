@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "generated_at": "2026-12-03T01:27:13.628677",
+    "generated_at": "2026-12-04T03:49:55.322025",
     "taxonomy": {
       "nation": [
         {
@@ -8527,6 +8527,29 @@
       ]
     },
     {
+      "name": "白羽的祈祷 ",
+      "painting": "daiduo_3",
+      "ship_group": "20204",
+      "nation": 2,
+      "nation_name": "皇家",
+      "rarity": 5,
+      "rarity_name": "超稀有",
+      "ship_type": 2,
+      "ship_type_name": "轻巡",
+      "res_list": [
+        "painting/daiduo_3_tex",
+        "painting/daiduo_3_rw_tex",
+        "painting/daiduo_3_rw_hx_tex",
+        "painting/daiduo_3_n_rw_tex",
+        "painting/daiduo_3_n_rw_hx_tex",
+        "painting/daiduo_3_n_hx",
+        "painting/daiduo_3_n",
+        "painting/daiduo_3_hx_tex",
+        "painting/daiduo_3_hx",
+        "painting/daiduo_3"
+      ]
+    },
+    {
       "name": "贝尔法斯特",
       "painting": "beierfasite",
       "ship_group": "20212",
@@ -14542,6 +14565,31 @@
         "painting/daofeng_7_n_rw_tex",
         "painting/daofeng_7_n",
         "painting/daofeng_7"
+      ]
+    },
+    {
+      "name": "恋天使的呼唤",
+      "painting": "daofeng_8",
+      "ship_group": "30129",
+      "nation": 3,
+      "nation_name": "重樱",
+      "rarity": 6,
+      "rarity_name": "海上传奇",
+      "ship_type": 1,
+      "ship_type_name": "驱逐",
+      "res_list": [
+        "painting/daofeng_8_tex",
+        "painting/daofeng_8_rw_tex",
+        "painting/daofeng_8_rw_hx_tex",
+        "painting/daofeng_8_n_tex",
+        "painting/daofeng_8_n_rw_tex",
+        "painting/daofeng_8_n_rw_hx_tex",
+        "painting/daofeng_8_n_hx_tex",
+        "painting/daofeng_8_n_hx",
+        "painting/daofeng_8_n",
+        "painting/daofeng_8_hx_tex",
+        "painting/daofeng_8_hx",
+        "painting/daofeng_8"
       ]
     },
     {
