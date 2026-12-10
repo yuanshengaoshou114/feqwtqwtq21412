@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "generated_at": "2026-12-09T23:56:19.165708",
+    "generated_at": "2026-12-10T12:28:28.744396",
     "taxonomy": {
       "nation": [
         {
@@ -34416,7 +34416,6 @@
       "ship_type": 7,
       "ship_type_name": "正航",
       "res_list": [
-        "painting/banerwei_2bg_tex",
         "painting/banerwei_2_tex",
         "painting/banerwei_2_rw_tex",
         "painting/banerwei_2_n_tex",
@@ -43981,6 +43980,23 @@
       ]
     },
     {
+      "name": "克莱蒙梭·META",
+      "painting": "npckelaimengsuo_alter",
+      "ship_group": "900565",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/npckelaimengsuo_alter_tex",
+        "painting/npckelaimengsuo_alter_rw_tex",
+        "painting/npckelaimengsuo_alter_bj1_tex",
+        "painting/npckelaimengsuo_alter"
+      ]
+    },
+    {
       "name": "水星号",
       "painting": "shuixinghao",
       "ship_group": "960017",
@@ -44241,6 +44257,23 @@
         "painting/kaiersheng_alter_n",
         "painting/kaiersheng_alter_bj_tex",
         "painting/kaiersheng_alter"
+      ]
+    },
+    {
+      "name": "可怖·META",
+      "painting": "kebu_alter",
+      "ship_group": "970115",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/kebu_alter_tex",
+        "painting/kebu_alter_rw_tex",
+        "painting/kebu_alter_bj_tex",
+        "painting/kebu_alter"
       ]
     },
     {

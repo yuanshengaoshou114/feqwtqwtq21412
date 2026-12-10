@@ -457840,7 +457840,7 @@
     "summon_offset": 0,
     "scale": 100,
     "raid_distance": 0,
-    "english_name": "Soobrazitelny.META",
+    "english_name": "Kersaint·META",
     "oxy_cost": 0,
     "skin_id": 9701140,
     "attack_duration": 0,
@@ -457968,7 +457968,7 @@
     "summon_offset": 0,
     "scale": 100,
     "raid_distance": 0,
-    "english_name": "Soobrazitelny.META",
+    "english_name": "Kersaint·META",
     "oxy_cost": 0,
     "skin_id": 9701140,
     "attack_duration": 0,
@@ -458096,7 +458096,7 @@
     "summon_offset": 0,
     "scale": 100,
     "raid_distance": 0,
-    "english_name": "Soobrazitelny.META",
+    "english_name": "Kersaint·META",
     "oxy_cost": 0,
     "skin_id": 9701140,
     "attack_duration": 0,
@@ -458224,7 +458224,7 @@
     "summon_offset": 0,
     "scale": 100,
     "raid_distance": 0,
-    "english_name": "Soobrazitelny.META",
+    "english_name": "Kersaint·META",
     "oxy_cost": 0,
     "skin_id": 9701140,
     "attack_duration": 0,
@@ -458335,6 +458335,518 @@
     "gift_dislike": {
       "0": 180003,
       "1": 180009
+    }
+  },
+  "9701151": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "可怖·META",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9701151,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Le Terrible.META",
+    "oxy_cost": 0,
+    "skin_id": 9701150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 380,
+      "1": 33,
+      "2": 51,
+      "3": 26,
+      "4": 0,
+      "5": 73,
+      "6": 0,
+      "7": 52,
+      "8": 83,
+      "9": 54,
+      "10": 75,
+      "11": 48
+    },
+    "attrs_growth": {
+      "0": 7704,
+      "1": 419,
+      "2": 690,
+      "3": 355,
+      "4": 0,
+      "5": 507,
+      "6": 0,
+      "7": 706,
+      "8": 1096,
+      "9": 0,
+      "10": 0,
+      "11": 641
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.4,
+      "1": 1.2,
+      "2": 1.15
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "LeTerribleMETA"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180008
+    }
+  },
+  "9701152": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "可怖·META",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9701152,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Le Terrible.META",
+    "oxy_cost": 0,
+    "skin_id": 9701150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 473,
+      "1": 41,
+      "2": 64,
+      "3": 32,
+      "4": 0,
+      "5": 73,
+      "6": 0,
+      "7": 52,
+      "8": 83,
+      "9": 54,
+      "10": 75,
+      "11": 60
+    },
+    "attrs_growth": {
+      "0": 7704,
+      "1": 419,
+      "2": 690,
+      "3": 355,
+      "4": 0,
+      "5": 507,
+      "6": 0,
+      "7": 706,
+      "8": 1096,
+      "9": 0,
+      "10": 0,
+      "11": 641
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.45,
+      "1": 1.2,
+      "2": 1.15
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "LeTerribleMETA"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180008
+    }
+  },
+  "9701153": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "可怖·META",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9701153,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Le Terrible.META",
+    "oxy_cost": 0,
+    "skin_id": 9701150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 658,
+      "1": 58,
+      "2": 89,
+      "3": 45,
+      "4": 0,
+      "5": 73,
+      "6": 0,
+      "7": 52,
+      "8": 83,
+      "9": 54,
+      "10": 75,
+      "11": 84
+    },
+    "attrs_growth": {
+      "0": 7704,
+      "1": 419,
+      "2": 690,
+      "3": 355,
+      "4": 0,
+      "5": 507,
+      "6": 0,
+      "7": 706,
+      "8": 1096,
+      "9": 0,
+      "10": 0,
+      "11": 641
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.55,
+      "1": 1.2,
+      "2": 1.15
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "LeTerribleMETA"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180008
+    }
+  },
+  "9701154": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "可怖·META",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9701154,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Le Terrible.META",
+    "oxy_cost": 0,
+    "skin_id": 9701150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 936,
+      "1": 83,
+      "2": 126,
+      "3": 64,
+      "4": 0,
+      "5": 73,
+      "6": 0,
+      "7": 52,
+      "8": 83,
+      "9": 54,
+      "10": 75,
+      "11": 119
+    },
+    "attrs_growth": {
+      "0": 7704,
+      "1": 419,
+      "2": 690,
+      "3": 355,
+      "4": 0,
+      "5": 507,
+      "6": 0,
+      "7": 706,
+      "8": 1096,
+      "9": 0,
+      "10": 0,
+      "11": 641
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.6,
+      "1": 1.25,
+      "2": 1.2
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "LeTerribleMETA"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180008
     }
   },
   "9702011": {

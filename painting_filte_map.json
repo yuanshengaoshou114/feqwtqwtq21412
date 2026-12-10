@@ -2059,12 +2059,11 @@
   "banerwei_2": {
     "key": "banerwei_2",
     "res_list": {
-      "0": "painting/banerwei_2bg_tex",
-      "1": "painting/banerwei_2_tex",
-      "2": "painting/banerwei_2_rw_tex",
-      "3": "painting/banerwei_2_n_tex",
-      "4": "painting/banerwei_2_n",
-      "5": "painting/banerwei_2"
+      "0": "painting/banerwei_2_tex",
+      "1": "painting/banerwei_2_rw_tex",
+      "2": "painting/banerwei_2_n_tex",
+      "3": "painting/banerwei_2_n",
+      "4": "painting/banerwei_2"
     }
   },
   "banerwei_3": {
@@ -10501,6 +10500,15 @@
       "1": "painting/kebu_3"
     }
   },
+  "kebu_alter": {
+    "key": "kebu_alter",
+    "res_list": {
+      "0": "painting/kebu_alter_tex",
+      "1": "painting/kebu_alter_rw_tex",
+      "2": "painting/kebu_alter_bj_tex",
+      "3": "painting/kebu_alter"
+    }
+  },
   "keerke": {
     "key": "keerke",
     "res_list": {
@@ -15079,6 +15087,15 @@
       "0": "painting/npcjunzhu_5_tex",
       "1": "painting/npcjunzhu_5_rw_tex",
       "2": "painting/npcjunzhu_5"
+    }
+  },
+  "npckelaimengsuo_alter": {
+    "key": "npckelaimengsuo_alter",
+    "res_list": {
+      "0": "painting/npckelaimengsuo_alter_tex",
+      "1": "painting/npckelaimengsuo_alter_rw_tex",
+      "2": "painting/npckelaimengsuo_alter_bj1_tex",
+      "3": "painting/npckelaimengsuo_alter"
     }
   },
   "npckelaite_2": {
