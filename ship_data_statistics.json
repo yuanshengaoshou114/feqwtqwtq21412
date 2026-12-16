@@ -350445,6 +350445,502 @@
       "1": 180004
     }
   },
+  "801101": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "空想",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 801101,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Le Fantasque",
+    "oxy_cost": 0,
+    "skin_id": 801100,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 338,
+      "1": 25,
+      "2": 69,
+      "3": 32,
+      "4": 0,
+      "5": 83,
+      "6": 0,
+      "7": 77,
+      "8": 80,
+      "9": 49.2,
+      "10": 74,
+      "11": 51
+    },
+    "attrs_growth": {
+      "0": 9631,
+      "1": 345,
+      "2": 890,
+      "3": 693,
+      "4": 0,
+      "5": 578,
+      "6": 0,
+      "7": 1187,
+      "8": 1533,
+      "9": 0,
+      "10": 0,
+      "11": 582
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {},
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.3,
+      "1": 1.15,
+      "2": 1.15
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Le Fantasque-Class",
+      "1": "Le Fantasque"
+    },
+    "gift_dislike": {}
+  },
+  "801102": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "空想",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 801102,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Le Fantasque",
+    "oxy_cost": 0,
+    "skin_id": 801100,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 420,
+      "1": 31,
+      "2": 86,
+      "3": 40,
+      "4": 0,
+      "5": 83,
+      "6": 0,
+      "7": 77,
+      "8": 80,
+      "9": 49.2,
+      "10": 74,
+      "11": 64
+    },
+    "attrs_growth": {
+      "0": 9631,
+      "1": 345,
+      "2": 890,
+      "3": 693,
+      "4": 0,
+      "5": 578,
+      "6": 0,
+      "7": 1187,
+      "8": 1533,
+      "9": 0,
+      "10": 0,
+      "11": 582
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {},
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.35,
+      "1": 1.15,
+      "2": 1.15
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Le Fantasque-Class",
+      "1": "Le Fantasque"
+    },
+    "gift_dislike": {}
+  },
+  "801103": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "空想",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 801103,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Le Fantasque",
+    "oxy_cost": 0,
+    "skin_id": 801100,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 585,
+      "1": 43,
+      "2": 120,
+      "3": 55,
+      "4": 0,
+      "5": 83,
+      "6": 0,
+      "7": 77,
+      "8": 80,
+      "9": 49.2,
+      "10": 74,
+      "11": 89
+    },
+    "attrs_growth": {
+      "0": 9631,
+      "1": 345,
+      "2": 890,
+      "3": 693,
+      "4": 0,
+      "5": 578,
+      "6": 0,
+      "7": 1187,
+      "8": 1533,
+      "9": 0,
+      "10": 0,
+      "11": 582
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {},
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.45,
+      "1": 1.15,
+      "2": 1.15
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Le Fantasque-Class",
+      "1": "Le Fantasque"
+    },
+    "gift_dislike": {}
+  },
+  "801104": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "空想",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 801104,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Le Fantasque",
+    "oxy_cost": 0,
+    "skin_id": 801100,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 833,
+      "1": 62,
+      "2": 172,
+      "3": 79,
+      "4": 0,
+      "5": 83,
+      "6": 0,
+      "7": 77,
+      "8": 80,
+      "9": 49.2,
+      "10": 74,
+      "11": 127
+    },
+    "attrs_growth": {
+      "0": 9631,
+      "1": 345,
+      "2": 890,
+      "3": 693,
+      "4": 0,
+      "5": 578,
+      "6": 0,
+      "7": 1187,
+      "8": 1533,
+      "9": 0,
+      "10": 0,
+      "11": 582
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {},
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.5,
+      "1": 1.2,
+      "2": 1.2
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Le Fantasque-Class",
+      "1": "Le Fantasque"
+    },
+    "gift_dislike": {}
+  },
   "802011": {
     "nationality": 8,
     "oxy_max": 0,
@@ -352523,6 +353019,530 @@
     "gift_dislike": {
       "0": 180005,
       "1": 180009
+    }
+  },
+  "802051": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 2,
+    "name": "乔治·莱格",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 802051,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Georges Leygues",
+    "oxy_cost": 0,
+    "skin_id": 802050,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 601,
+      "1": 34,
+      "2": 55,
+      "3": 70,
+      "4": 0,
+      "5": 71,
+      "6": 0,
+      "7": 60,
+      "8": 38,
+      "9": 31,
+      "10": 60,
+      "11": 38
+    },
+    "attrs_growth": {
+      "0": 17124,
+      "1": 470,
+      "2": 734,
+      "3": 1453,
+      "4": 0,
+      "5": 496,
+      "6": 0,
+      "7": 881,
+      "8": 736,
+      "9": 0,
+      "10": 0,
+      "11": 447
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {
+      "0": 271
+    },
+    "default_equip_list": {
+      "0": 101,
+      "1": 105,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 147
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.45,
+      "1": 1.4,
+      "2": 0.9,
+      "3": 0.3
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Georges Leygues"
+    },
+    "gift_dislike": {
+      "0": 180004,
+      "1": 180006
+    }
+  },
+  "802052": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 2,
+    "name": "乔治·莱格",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 802052,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Georges Leygues",
+    "oxy_cost": 0,
+    "skin_id": 802050,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 748,
+      "1": 42,
+      "2": 69,
+      "3": 87,
+      "4": 0,
+      "5": 71,
+      "6": 0,
+      "7": 60,
+      "8": 38,
+      "9": 31,
+      "10": 60,
+      "11": 47
+    },
+    "attrs_growth": {
+      "0": 17124,
+      "1": 470,
+      "2": 734,
+      "3": 1453,
+      "4": 0,
+      "5": 496,
+      "6": 0,
+      "7": 881,
+      "8": 736,
+      "9": 0,
+      "10": 0,
+      "11": 447
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {
+      "0": 272
+    },
+    "default_equip_list": {
+      "0": 101,
+      "1": 105,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 147
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.47,
+      "1": 1.42,
+      "2": 0.92,
+      "3": 0.3
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Georges Leygues"
+    },
+    "gift_dislike": {
+      "0": 180004,
+      "1": 180006
+    }
+  },
+  "802053": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 2,
+    "name": "乔治·莱格",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 802053,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Georges Leygues",
+    "oxy_cost": 0,
+    "skin_id": 802050,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 1041,
+      "1": 59,
+      "2": 96,
+      "3": 121,
+      "4": 0,
+      "5": 71,
+      "6": 0,
+      "7": 60,
+      "8": 38,
+      "9": 31,
+      "10": 60,
+      "11": 66
+    },
+    "attrs_growth": {
+      "0": 17124,
+      "1": 470,
+      "2": 734,
+      "3": 1453,
+      "4": 0,
+      "5": 496,
+      "6": 0,
+      "7": 881,
+      "8": 736,
+      "9": 0,
+      "10": 0,
+      "11": 447
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {
+      "0": 273
+    },
+    "default_equip_list": {
+      "0": 101,
+      "1": 105,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 147
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.5,
+      "1": 1.45,
+      "2": 0.95,
+      "3": 0.3
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Georges Leygues"
+    },
+    "gift_dislike": {
+      "0": 180004,
+      "1": 180006
+    }
+  },
+  "802054": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 2,
+    "name": "乔治·莱格",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 802054,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Georges Leygues",
+    "oxy_cost": 0,
+    "skin_id": 802050,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 1481,
+      "1": 84,
+      "2": 136,
+      "3": 172,
+      "4": 0,
+      "5": 71,
+      "6": 0,
+      "7": 60,
+      "8": 38,
+      "9": 31,
+      "10": 60,
+      "11": 94
+    },
+    "attrs_growth": {
+      "0": 17124,
+      "1": 470,
+      "2": 734,
+      "3": 1453,
+      "4": 0,
+      "5": 496,
+      "6": 0,
+      "7": 881,
+      "8": 736,
+      "9": 0,
+      "10": 0,
+      "11": 447
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {
+      "0": 274
+    },
+    "default_equip_list": {
+      "0": 101,
+      "1": 105,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 147
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.55,
+      "1": 1.5,
+      "2": 1,
+      "3": 0.3
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Georges Leygues"
+    },
+    "gift_dislike": {
+      "0": 180004,
+      "1": 180006
     }
   },
   "803011": {
@@ -356125,6 +357145,522 @@
     "gift_dislike": {
       "0": 180002,
       "1": 180009
+    }
+  },
+  "805041": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "诺曼底",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 805041,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Normandie",
+    "oxy_cost": 0,
+    "skin_id": 805040,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 1510,
+      "1": 86,
+      "2": 0,
+      "3": 55,
+      "4": 0,
+      "5": 66,
+      "6": 0,
+      "7": 26,
+      "8": 9,
+      "9": 32,
+      "10": 66,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 40843,
+      "1": 1045,
+      "2": 0,
+      "3": 1183,
+      "4": 0,
+      "5": 457,
+      "6": 0,
+      "7": 379,
+      "8": 263,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 2,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.2,
+      "1": 2,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Normandie",
+      "1": "NormandieHealReady"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180005
+    }
+  },
+  "805042": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "诺曼底",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 805042,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Normandie",
+    "oxy_cost": 0,
+    "skin_id": 805040,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 1878,
+      "1": 107,
+      "2": 0,
+      "3": 69,
+      "4": 0,
+      "5": 66,
+      "6": 0,
+      "7": 26,
+      "8": 9,
+      "9": 32,
+      "10": 66,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 40843,
+      "1": 1045,
+      "2": 0,
+      "3": 1183,
+      "4": 0,
+      "5": 457,
+      "6": 0,
+      "7": 379,
+      "8": 263,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 2,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.25,
+      "1": 2,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Normandie",
+      "1": "NormandieHealReady"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180005
+    }
+  },
+  "805043": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "诺曼底",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 805043,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Normandie",
+    "oxy_cost": 0,
+    "skin_id": 805040,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 2615,
+      "1": 150,
+      "2": 0,
+      "3": 96,
+      "4": 0,
+      "5": 66,
+      "6": 0,
+      "7": 26,
+      "8": 9,
+      "9": 32,
+      "10": 66,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 40843,
+      "1": 1045,
+      "2": 0,
+      "3": 1183,
+      "4": 0,
+      "5": 457,
+      "6": 0,
+      "7": 379,
+      "8": 263,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 2,
+      "1": 3,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.35,
+      "1": 2,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Normandie",
+      "1": "NormandieHealReady"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180005
+    }
+  },
+  "805044": {
+    "nationality": 8,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "诺曼底",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 805044,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Normandie",
+    "oxy_cost": 0,
+    "skin_id": 805040,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 3719,
+      "1": 214,
+      "2": 0,
+      "3": 136,
+      "4": 0,
+      "5": 66,
+      "6": 0,
+      "7": 26,
+      "8": 9,
+      "9": 32,
+      "10": 66,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 40843,
+      "1": 1045,
+      "2": 0,
+      "3": 1183,
+      "4": 0,
+      "5": 457,
+      "6": 0,
+      "7": 379,
+      "8": 263,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 2,
+      "1": 3,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.5,
+      "1": 2,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Normandie",
+      "1": "NormandieHealReady"
+    },
+    "gift_dislike": {
+      "0": 180002,
+      "1": 180005
     }
   },
   "806011": {
@@ -361203,6 +362739,522 @@
       "1": 180007
     }
   },
+  "901151": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "卡萨尔",
+    "huntingrange_level": 0,
+    "star": 2,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901151,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Cassard",
+    "oxy_cost": 0,
+    "skin_id": 901150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 301,
+      "1": 25,
+      "2": 57,
+      "3": 30,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 77,
+      "8": 78,
+      "9": 43.2,
+      "10": 50,
+      "11": 51
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 342,
+      "2": 756,
+      "3": 656,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1187,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 583
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.2,
+      "1": 1.35,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class",
+      "1": "CassardHA"
+    },
+    "gift_dislike": {
+      "0": 180003,
+      "1": 180005
+    }
+  },
+  "901152": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "卡萨尔",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901152,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Cassard",
+    "oxy_cost": 0,
+    "skin_id": 901150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 374,
+      "1": 31,
+      "2": 71,
+      "3": 37,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 77,
+      "8": 78,
+      "9": 43.2,
+      "10": 50,
+      "11": 64
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 342,
+      "2": 756,
+      "3": 656,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1187,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 583
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.25,
+      "1": 1.35,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class",
+      "1": "CassardHA"
+    },
+    "gift_dislike": {
+      "0": 180003,
+      "1": 180005
+    }
+  },
+  "901153": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "卡萨尔",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901153,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Cassard",
+    "oxy_cost": 0,
+    "skin_id": 901150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 521,
+      "1": 43,
+      "2": 99,
+      "3": 52,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 77,
+      "8": 78,
+      "9": 43.2,
+      "10": 50,
+      "11": 89
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 342,
+      "2": 756,
+      "3": 656,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1187,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 583
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.35,
+      "1": 1.35,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class",
+      "1": "CassardHA"
+    },
+    "gift_dislike": {
+      "0": 180003,
+      "1": 180005
+    }
+  },
+  "901154": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "卡萨尔",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901154,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Cassard",
+    "oxy_cost": 0,
+    "skin_id": 901150,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 742,
+      "1": 62,
+      "2": 141,
+      "3": 74,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 77,
+      "8": 78,
+      "9": 43.2,
+      "10": 50,
+      "11": 127
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 342,
+      "2": 756,
+      "3": 656,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1187,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 583
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.4,
+      "1": 1.4,
+      "2": 0.75
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class",
+      "1": "CassardHA"
+    },
+    "gift_dislike": {
+      "0": 180003,
+      "1": 180005
+    }
+  },
   "901041": {
     "nationality": 9,
     "oxy_max": 0,
@@ -365321,6 +367373,518 @@
     "gift_dislike": {
       "0": 180006,
       "1": 180007
+    }
+  },
+  "901161": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "骑士保罗",
+    "huntingrange_level": 0,
+    "star": 2,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901161,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Chevalier Paul",
+    "oxy_cost": 0,
+    "skin_id": 901160,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 301,
+      "1": 25,
+      "2": 57,
+      "3": 31,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 76,
+      "8": 78,
+      "9": 43.2,
+      "10": 41,
+      "11": 52
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 350,
+      "2": 765,
+      "3": 673,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1163,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 593
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.2,
+      "1": 1.35,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class"
+    },
+    "gift_dislike": {
+      "0": 180007,
+      "1": 180008
+    }
+  },
+  "901162": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "骑士保罗",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901162,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Chevalier Paul",
+    "oxy_cost": 0,
+    "skin_id": 901160,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 374,
+      "1": 31,
+      "2": 71,
+      "3": 39,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 76,
+      "8": 78,
+      "9": 43.2,
+      "10": 41,
+      "11": 65
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 350,
+      "2": 765,
+      "3": 673,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1163,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 593
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.25,
+      "1": 1.35,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class"
+    },
+    "gift_dislike": {
+      "0": 180007,
+      "1": 180008
+    }
+  },
+  "901163": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "骑士保罗",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901163,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Chevalier Paul",
+    "oxy_cost": 0,
+    "skin_id": 901160,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 521,
+      "1": 44,
+      "2": 100,
+      "3": 54,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 76,
+      "8": 78,
+      "9": 43.2,
+      "10": 41,
+      "11": 91
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 350,
+      "2": 765,
+      "3": 673,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1163,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 593
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.35,
+      "1": 1.35,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class"
+    },
+    "gift_dislike": {
+      "0": 180007,
+      "1": 180008
+    }
+  },
+  "901164": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "骑士保罗",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 4,
+    "ammo": 0,
+    "id": 901164,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "MNF Chevalier Paul",
+    "oxy_cost": 0,
+    "skin_id": 901160,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 742,
+      "1": 63,
+      "2": 142,
+      "3": 76,
+      "4": 0,
+      "5": 77,
+      "6": 0,
+      "7": 76,
+      "8": 78,
+      "9": 43.2,
+      "10": 41,
+      "11": 130
+    },
+    "attrs_growth": {
+      "0": 8580,
+      "1": 350,
+      "2": 765,
+      "3": 673,
+      "4": 0,
+      "5": 534,
+      "6": 0,
+      "7": 1163,
+      "8": 1445,
+      "9": 0,
+      "10": 0,
+      "11": 593
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.4,
+      "1": 1.4,
+      "2": 0.75
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Vauquelin-Class"
+    },
+    "gift_dislike": {
+      "0": 180007,
+      "1": 180008
     }
   },
   "902011": {
@@ -424657,7 +427221,9 @@
     "hunting_range": {
       "0": {}
     },
-    "tag_list": {}
+    "tag_list": {
+      "0": "Siren Compiler"
+    }
   },
   "900507": {
     "nationality": 2,
@@ -428407,6 +430973,254 @@
       "1": 180003
     }
   },
+  "900570": {
+    "nationality": 99,
+    "oxy_max": 0,
+    "type": 18,
+    "name": "清除者",
+    "huntingrange_level": 0,
+    "gift_dislike": "",
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 900570,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Siren Omitter",
+    "oxy_cost": 0,
+    "skin_id": 900570,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 33133,
+      "1": 22293,
+      "2": 90633
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Siren Omitter"
+    }
+  },
+  "900571": {
+    "nationality": 99,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "测试者",
+    "huntingrange_level": 0,
+    "gift_dislike": "",
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 900571,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Siren Tester",
+    "oxy_cost": 0,
+    "skin_id": 900571,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "air"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 90173,
+      "1": 96033,
+      "2": 90633
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Siren Tester"
+    }
+  },
   "900801": {
     "nationality": 105,
     "oxy_max": 0,
@@ -428471,7 +431285,9 @@
       "10": 0,
       "11": 447
     },
-    "lock": {},
+    "lock": {
+      "0": "air"
+    },
     "cld_box": {
       "0": 4,
       "1": 5,
@@ -430442,6 +433258,257 @@
     "gift_dislike": {
       "0": 180005,
       "1": 180009
+    }
+  },
+  "900816": {
+    "nationality": 9,
+    "oxy_max": 0,
+    "type": 1,
+    "name": "空想",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 900816,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "FFNF Le Fantasque",
+    "oxy_cost": 0,
+    "skin_id": 801100,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 1,
+    "attrs": {
+      "0": 833,
+      "1": 62,
+      "2": 172,
+      "3": 79,
+      "4": 0,
+      "5": 83,
+      "6": 0,
+      "7": 77,
+      "8": 80,
+      "9": 49.2,
+      "10": 74,
+      "11": 127
+    },
+    "attrs_growth": {
+      "0": 9631,
+      "1": 345,
+      "2": 890,
+      "3": 693,
+      "4": 0,
+      "5": 578,
+      "6": 0,
+      "7": 1187,
+      "8": 1533,
+      "9": 0,
+      "10": 0,
+      "11": 582
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {},
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 100,
+      "1": 106,
+      "2": 104
+    },
+    "depth_charge_list": {
+      "0": 141
+    },
+    "base_list": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.5,
+      "1": 1.25,
+      "2": 1.2
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Le Fantasque-Class",
+      "1": "Le Fantasque"
+    },
+    "gift_dislike": {}
+  },
+  "900817": {
+    "nationality": 1,
+    "oxy_max": 0,
+    "type": 10,
+    "name": "奇尔沙治",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 6,
+    "ammo": 0,
+    "id": 900817,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "simulation",
+    "oxy_cost": 0,
+    "skin_id": 199040,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 1571,
+      "1": 83,
+      "2": 0,
+      "3": 63,
+      "4": 70,
+      "5": 56,
+      "6": 0,
+      "7": 28,
+      "8": 8,
+      "9": 30,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 40236,
+      "1": 1695,
+      "2": 0,
+      "3": 1333,
+      "4": 1661,
+      "5": 391,
+      "6": 0,
+      "7": 397,
+      "8": 233,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 14550,
+      "1": 17390,
+      "2": 16470
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 4,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.3,
+      "1": 1.8,
+      "2": 1
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "Plan-Class"
+    },
+    "gift_dislike": {
+      "0": 180006,
+      "1": 180007
     }
   },
   "900907": {
@@ -476990,6 +480057,518 @@
     "gift_dislike": {
       "0": 180005,
       "1": 180007
+    }
+  },
+  "9705111": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "克莱蒙梭·META",
+    "huntingrange_level": 0,
+    "star": 3,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9705111,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Clemenceau.META",
+    "oxy_cost": 0,
+    "skin_id": 9705110,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 1334,
+      "1": 89,
+      "2": 0,
+      "3": 49,
+      "4": 0,
+      "5": 64,
+      "6": 0,
+      "7": 19,
+      "8": 7,
+      "9": 32,
+      "10": 60,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 25156,
+      "1": 1017,
+      "2": 0,
+      "3": 664,
+      "4": 0,
+      "5": 446,
+      "6": 0,
+      "7": 291,
+      "8": 226,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.3,
+      "1": 2,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "ClemenceauMETA"
+    },
+    "gift_dislike": {
+      "0": 180005,
+      "1": 180009
+    }
+  },
+  "9705112": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "克莱蒙梭·META",
+    "huntingrange_level": 0,
+    "star": 4,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9705112,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Clemenceau.META",
+    "oxy_cost": 0,
+    "skin_id": 9705110,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 1659,
+      "1": 111,
+      "2": 0,
+      "3": 61,
+      "4": 0,
+      "5": 64,
+      "6": 0,
+      "7": 19,
+      "8": 7,
+      "9": 32,
+      "10": 60,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 25156,
+      "1": 1017,
+      "2": 0,
+      "3": 664,
+      "4": 0,
+      "5": 446,
+      "6": 0,
+      "7": 291,
+      "8": 226,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.35,
+      "1": 2,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "ClemenceauMETA"
+    },
+    "gift_dislike": {
+      "0": 180005,
+      "1": 180009
+    }
+  },
+  "9705113": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "克莱蒙梭·META",
+    "huntingrange_level": 0,
+    "star": 5,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9705113,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Clemenceau.META",
+    "oxy_cost": 0,
+    "skin_id": 9705110,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 2310,
+      "1": 155,
+      "2": 0,
+      "3": 85,
+      "4": 0,
+      "5": 64,
+      "6": 0,
+      "7": 19,
+      "8": 7,
+      "9": 32,
+      "10": 60,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 25156,
+      "1": 1017,
+      "2": 0,
+      "3": 664,
+      "4": 0,
+      "5": 446,
+      "6": 0,
+      "7": 291,
+      "8": 226,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 3,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.45,
+      "1": 2,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "ClemenceauMETA"
+    },
+    "gift_dislike": {
+      "0": 180005,
+      "1": 180009
+    }
+  },
+  "9705114": {
+    "nationality": 97,
+    "oxy_max": 0,
+    "type": 5,
+    "name": "克莱蒙梭·META",
+    "huntingrange_level": 0,
+    "star": 6,
+    "oxy_recovery": 0,
+    "backyard_speed": "0.3",
+    "rarity": 5,
+    "ammo": 0,
+    "id": 9705114,
+    "summon_offset": 0,
+    "scale": 100,
+    "raid_distance": 0,
+    "english_name": "Clemenceau.META",
+    "oxy_cost": 0,
+    "skin_id": 9705110,
+    "attack_duration": 0,
+    "oxy_recovery_surface": 0,
+    "oxy_recovery_bench": 0,
+    "armor_type": 3,
+    "attrs": {
+      "0": 3286,
+      "1": 221,
+      "2": 0,
+      "3": 122,
+      "4": 0,
+      "5": 64,
+      "6": 0,
+      "7": 19,
+      "8": 7,
+      "9": 32,
+      "10": 60,
+      "11": 0
+    },
+    "attrs_growth": {
+      "0": 25156,
+      "1": 1017,
+      "2": 0,
+      "3": 664,
+      "4": 0,
+      "5": 446,
+      "6": 0,
+      "7": 291,
+      "8": 226,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "attrs_growth_extra": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "lock": {
+      "0": "torpedo",
+      "1": "air",
+      "2": "antisub"
+    },
+    "cld_box": {
+      "0": 4,
+      "1": 5,
+      "2": 5
+    },
+    "cld_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "aim_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "position_offset": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "fix_equip_list": {},
+    "default_equip_list": {
+      "0": 103,
+      "1": 101,
+      "2": 104
+    },
+    "depth_charge_list": {},
+    "base_list": {
+      "0": 1,
+      "1": 3,
+      "2": 1
+    },
+    "parallel_max": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    },
+    "preload_count": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "equipment_proficiency": {
+      "0": 1.6,
+      "1": 2,
+      "2": 0.7
+    },
+    "strategy_list": {},
+    "hunting_range": {
+      "0": {}
+    },
+    "tag_list": {
+      "0": "ClemenceauMETA"
+    },
+    "gift_dislike": {
+      "0": 180005,
+      "1": 180009
     }
   },
   "9706011": {

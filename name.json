@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "generated_at": "2026-12-16T08:20:17.459849",
+    "generated_at": "2026-12-16T19:16:34.251576",
     "taxonomy": {
       "nation": [
         {
@@ -566,6 +566,24 @@
         "painting/yuekechengii_3_n_rw_tex",
         "painting/yuekechengii_3_n",
         "painting/yuekechengii_3"
+      ]
+    },
+    {
+      "name": "绮梦安然",
+      "painting": "yuekechengII_5",
+      "ship_group": "10710",
+      "nation": 1,
+      "nation_name": "白鹰",
+      "rarity": 6,
+      "rarity_name": "海上传奇",
+      "ship_type": 7,
+      "ship_type_name": "正航",
+      "res_list": [
+        "painting/yuekechengii_5_tex",
+        "painting/yuekechengii_5_rw_tex",
+        "painting/yuekechengii_5_n_rw_tex",
+        "painting/yuekechengii_5_n",
+        "painting/yuekechengii_5"
       ]
     },
     {
@@ -4396,6 +4414,25 @@
         "painting/shengluyisi_5_n_tex",
         "painting/shengluyisi_5_n",
         "painting/shengluyisi_5"
+      ]
+    },
+    {
+      "name": "圣路易斯·改",
+      "painting": "shengluyisi_g",
+      "ship_group": "10213",
+      "nation": 1,
+      "nation_name": "白鹰",
+      "rarity": 4,
+      "rarity_name": "精锐",
+      "ship_type": 2,
+      "ship_type_name": "轻巡",
+      "res_list": [
+        "painting/shengluyisi_g_tex",
+        "painting/shengluyisi_g_rw_tex",
+        "painting/shengluyisi_g_n_tex",
+        "painting/shengluyisi_g_n_rw_tex",
+        "painting/shengluyisi_g_n",
+        "painting/shengluyisi_g"
       ]
     },
     {
@@ -10175,6 +10212,24 @@
         "painting/aerbien_4_n_rw_tex",
         "painting/aerbien_4_n",
         "painting/aerbien_4"
+      ]
+    },
+    {
+      "name": "生涩的游戏时光",
+      "painting": "aerbien_5",
+      "ship_group": "20607",
+      "nation": 2,
+      "nation_name": "皇家",
+      "rarity": 5,
+      "rarity_name": "超稀有",
+      "ship_type": 6,
+      "ship_type_name": "轻航",
+      "res_list": [
+        "painting/aerbien_5_tex",
+        "painting/aerbien_5_rw_tex",
+        "painting/aerbien_5_n_rw_tex",
+        "painting/aerbien_5_n",
+        "painting/aerbien_5"
       ]
     },
     {
@@ -33989,6 +34044,33 @@
       ]
     },
     {
+      "name": "演出“魔法”练习中",
+      "painting": "shengnvzhende_4",
+      "ship_group": "80202",
+      "nation": 8,
+      "nation_name": "自由鸢尾",
+      "rarity": 5,
+      "rarity_name": "超稀有",
+      "ship_type": 2,
+      "ship_type_name": "轻巡",
+      "res_list": [
+        "painting/shengnvzhende_4_tex",
+        "painting/shengnvzhende_4_rw_tex",
+        "painting/shengnvzhende_4_rw_hx_tex",
+        "painting/shengnvzhende_4_n_tex",
+        "painting/shengnvzhende_4_n_rw_tex",
+        "painting/shengnvzhende_4_n_rw_hx_tex",
+        "painting/shengnvzhende_4_n_hx_tex",
+        "painting/shengnvzhende_4_n_hx",
+        "painting/shengnvzhende_4_n",
+        "painting/shengnvzhende_4_hx_tex",
+        "painting/shengnvzhende_4_hx",
+        "painting/shengnvzhende_4_bj_hx_tex",
+        "painting/shengnvzhende_4_bj1_tex",
+        "painting/shengnvzhende_4"
+      ]
+    },
+    {
       "name": "吉尚",
       "painting": "jishang",
       "ship_group": "80203",
@@ -42430,6 +42512,120 @@
       ]
     },
     {
+      "name": "空想",
+      "painting": "kongxiang",
+      "ship_group": "80110",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/kongxiang_tex",
+        "painting/kongxiang_rw_tex",
+        "painting/kongxiang_n_tex",
+        "painting/kongxiang_n_rw_tex",
+        "painting/kongxiang_n_bj_tex",
+        "painting/kongxiang_n",
+        "painting/kongxiang_bj1_tex",
+        "painting/kongxiang"
+      ]
+    },
+    {
+      "name": "怦然心动！",
+      "painting": "kongxiang_2",
+      "ship_group": "80110",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/kongxiang_2_tex",
+        "painting/kongxiang_2_rw_tex",
+        "painting/kongxiang_2_bj1_tex",
+        "painting/kongxiang_2"
+      ]
+    },
+    {
+      "name": "乔治·莱格",
+      "painting": "qiaozhilaige",
+      "ship_group": "80205",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/qiaozhilaige_tex",
+        "painting/qiaozhilaige_rw_tex",
+        "painting/qiaozhilaige_n_tex",
+        "painting/qiaozhilaige_n_rw_tex",
+        "painting/qiaozhilaige_n",
+        "painting/qiaozhilaige"
+      ]
+    },
+    {
+      "name": "失控边缘",
+      "painting": "qiaozhilaige_2",
+      "ship_group": "80205",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/qiaozhilaige_2_tex",
+        "painting/qiaozhilaige_2_rw_tex",
+        "painting/qiaozhilaige_2_n_rw_tex",
+        "painting/qiaozhilaige_2_n",
+        "painting/qiaozhilaige_2"
+      ]
+    },
+    {
+      "name": "诺曼底",
+      "painting": "nuomandi",
+      "ship_group": "80504",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/nuomandi_tex",
+        "painting/nuomandi_rw_tex",
+        "painting/nuomandi_n_tex",
+        "painting/nuomandi_n_rw_tex",
+        "painting/nuomandi_n",
+        "painting/nuomandi_bj1_tex",
+        "painting/nuomandi"
+      ]
+    },
+    {
+      "name": "今夜，由谁征服？",
+      "painting": "nuomandi_2",
+      "ship_group": "80504",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/nuomandi_2_tex",
+        "painting/nuomandi_2_rw_tex",
+        "painting/nuomandi_2_n_tex",
+        "painting/nuomandi_2_n_rw_tex",
+        "painting/nuomandi_2_n",
+        "painting/nuomandi_2"
+      ]
+    },
+    {
       "name": "阿罗芒什",
       "painting": "aluomangshi",
       "ship_group": "80602",
@@ -43980,9 +44176,9 @@
       ]
     },
     {
-      "name": "克莱蒙梭·META",
-      "painting": "npckelaimengsuo_alter",
-      "ship_group": "900565",
+      "name": "测试者",
+      "painting": "unknown1",
+      "ship_group": "900571",
       "nation": null,
       "nation_name": "其他",
       "rarity": null,
@@ -43990,10 +44186,89 @@
       "ship_type": null,
       "ship_type_name": "其他",
       "res_list": [
-        "painting/npckelaimengsuo_alter_tex",
-        "painting/npckelaimengsuo_alter_rw_tex",
-        "painting/npckelaimengsuo_alter_bj1_tex",
-        "painting/npckelaimengsuo_alter"
+        "painting/unknown1_tex",
+        "painting/unknown1_hx_tex",
+        "painting/unknown1_hx",
+        "painting/unknown1"
+      ]
+    },
+    {
+      "name": "卡萨尔",
+      "painting": "kasaer",
+      "ship_group": "90115",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/kasaer_tex",
+        "painting/kasaer_rw_tex",
+        "painting/kasaer"
+      ]
+    },
+    {
+      "name": "今夜，大闹一场！",
+      "painting": "kasaer_2",
+      "ship_group": "90115",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/kasaer_2_tex",
+        "painting/kasaer_2_rw_tex",
+        "painting/kasaer_2_rw_hx_tex",
+        "painting/kasaer_2_n_rw_tex",
+        "painting/kasaer_2_n_rw_hx_tex",
+        "painting/kasaer_2_n_hx",
+        "painting/kasaer_2_n_bj_tex",
+        "painting/kasaer_2_n_bj_hx_tex",
+        "painting/kasaer_2_n",
+        "painting/kasaer_2_hx_tex",
+        "painting/kasaer_2_hx",
+        "painting/kasaer_2_bj_hx_tex",
+        "painting/kasaer_2_bj1_tex",
+        "painting/kasaer_2"
+      ]
+    },
+    {
+      "name": "骑士保罗",
+      "painting": "qishibaoluo",
+      "ship_group": "90116",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/qishibaoluo_tex",
+        "painting/qishibaoluo_rw_tex",
+        "painting/qishibaoluo_bj2_tex",
+        "painting/qishibaoluo_bj1_tex",
+        "painting/qishibaoluo"
+      ]
+    },
+    {
+      "name": "吧台下，避难中——",
+      "painting": "qishibaoluo_2",
+      "ship_group": "90116",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/qishibaoluo_2_tex",
+        "painting/qishibaoluo_2_rw_tex",
+        "painting/qishibaoluo_2_n_rw_tex",
+        "painting/qishibaoluo_2_n",
+        "painting/qishibaoluo_2"
       ]
     },
     {
@@ -44310,6 +44585,26 @@
         "painting/niulunbao_alter_rw_tex",
         "painting/niulunbao_alter_bj_tex",
         "painting/niulunbao_alter"
+      ]
+    },
+    {
+      "name": "克莱蒙梭·META",
+      "painting": "kelaimengsuo_alter",
+      "ship_group": "970511",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/kelaimengsuo_alter_tex",
+        "painting/kelaimengsuo_alter_rw_tex",
+        "painting/kelaimengsuo_alter_n_tex",
+        "painting/kelaimengsuo_alter_n_rw_tex",
+        "painting/kelaimengsuo_alter_n",
+        "painting/kelaimengsuo_alter_bj1_tex",
+        "painting/kelaimengsuo_alter"
       ]
     },
     {
