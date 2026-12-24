@@ -442,6 +442,28 @@
       "5": "painting/aersasi_3"
     }
   },
+  "aersasi_4": {
+    "key": "aersasi_4",
+    "res_list": {
+      "0": "painting/aersasi_4_tex",
+      "1": "painting/aersasi_4_rw_tex",
+      "2": "painting/aersasi_4_n_rw_tex",
+      "3": "painting/aersasi_4_n",
+      "4": "painting/aersasi_4_bj1_tex",
+      "5": "painting/aersasi_4"
+    }
+  },
+  "aersasi_5": {
+    "key": "aersasi_5",
+    "res_list": {
+      "0": "painting/aersasi_5_tex",
+      "1": "painting/aersasi_5_rw_tex",
+      "2": "painting/aersasi_5_n_rw_tex",
+      "3": "painting/aersasi_5_n",
+      "4": "painting/aersasi_5_bj1_tex",
+      "5": "painting/aersasi_5"
+    }
+  },
   "afuleer": {
     "key": "afuleer",
     "res_list": {
@@ -2237,6 +2259,16 @@
       "3": "painting/baofengyu_n_rw_tex",
       "4": "painting/baofengyu_n",
       "5": "painting/baofengyu"
+    }
+  },
+  "baofengyu_2": {
+    "key": "baofengyu_2",
+    "res_list": {
+      "0": "painting/baofengyu_2_tex",
+      "1": "painting/baofengyu_2_rw_tex",
+      "2": "painting/baofengyu_2_n_rw_tex",
+      "3": "painting/baofengyu_2_n",
+      "4": "painting/baofengyu_2"
     }
   },
   "baolei1": {
@@ -4981,6 +5013,29 @@
       "7": "painting/dengken"
     }
   },
+  "dengken_2": {
+    "key": "dengken_2",
+    "res_list": {
+      "0": "painting/dengken_2_tex",
+      "1": "painting/dengken_2_rw_tex",
+      "2": "painting/dengken_2_rw_hx_tex",
+      "3": "painting/dengken_2_n_tex",
+      "4": "painting/dengken_2_n_rw_tex",
+      "5": "painting/dengken_2_n_rw_hx_tex",
+      "6": "painting/dengken_2_n_hx_tex",
+      "7": "painting/dengken_2_n_hx",
+      "8": "painting/dengken_2_n",
+      "9": "painting/dengken_2_hx_tex",
+      "10": "painting/dengken_2_hx",
+      "11": "painting/dengken_2"
+    }
+  },
+  "dengken_2_asmr": {
+    "key": "dengken_2_asmr",
+    "res_list": {
+      "0": "painting/dengken_2_asmr"
+    }
+  },
   "devil": {
     "key": "devil",
     "res_list": {
@@ -5748,6 +5803,16 @@
       "6": "painting/fage_2_hx_tex",
       "7": "painting/fage_2_hx",
       "8": "painting/fage_2"
+    }
+  },
+  "fage_3": {
+    "key": "fage_3",
+    "res_list": {
+      "0": "painting/fage_3_tex",
+      "1": "painting/fage_3_rw_tex",
+      "2": "painting/fage_3_n_rw_tex",
+      "3": "painting/fage_3_n",
+      "4": "painting/fage_3"
     }
   },
   "fanji": {
@@ -6576,6 +6641,17 @@
       "3": "painting/gaoliang_n_rw_tex",
       "4": "painting/gaoliang_n",
       "5": "painting/gaoliang"
+    }
+  },
+  "gaoliang_2": {
+    "key": "gaoliang_2",
+    "res_list": {
+      "0": "painting/gaoliang_2_tex",
+      "1": "painting/gaoliang_2_rw_tex",
+      "2": "painting/gaoliang_2_n_rw_tex",
+      "3": "painting/gaoliang_2_n",
+      "4": "painting/gaoliang_2_bj1_tex",
+      "5": "painting/gaoliang_2"
     }
   },
   "gaoxiong": {
@@ -13251,6 +13327,16 @@
       "10": "painting/makesi_hx",
       "11": "painting/makesi_bj_tex",
       "12": "painting/makesi"
+    }
+  },
+  "makesi_2": {
+    "key": "makesi_2",
+    "res_list": {
+      "0": "painting/makesi_2_tex",
+      "1": "painting/makesi_2_rw_tex",
+      "2": "painting/makesi_2_n_rw_tex",
+      "3": "painting/makesi_2_n",
+      "4": "painting/makesi_2"
     }
   },
   "malani": {
@@ -20244,6 +20330,25 @@
       "6": "painting/waerpalaisuo"
     }
   },
+  "waerpalaisuo_3": {
+    "key": "waerpalaisuo_3",
+    "res_list": {
+      "0": "painting/waerpalaisuo_3_tex",
+      "1": "painting/waerpalaisuo_3_rw_tex",
+      "2": "painting/waerpalaisuo_3_rw_hx_tex",
+      "3": "painting/waerpalaisuo_3_n_rw_tex",
+      "4": "painting/waerpalaisuo_3_n_rw_hx_tex",
+      "5": "painting/waerpalaisuo_3_n_hx",
+      "6": "painting/waerpalaisuo_3_n_bj_tex",
+      "7": "painting/waerpalaisuo_3_n_bj_hx_tex",
+      "8": "painting/waerpalaisuo_3_n",
+      "9": "painting/waerpalaisuo_3_hx_tex",
+      "10": "painting/waerpalaisuo_3_hx",
+      "11": "painting/waerpalaisuo_3_bj_hx_tex",
+      "12": "painting/waerpalaisuo_3_bj1_tex",
+      "13": "painting/waerpalaisuo_3"
+    }
+  },
   "wanpi": {
     "key": "wanpi",
     "res_list": {
@@ -21380,7 +21485,9 @@
     "key": "xiaoyue_2",
     "res_list": {
       "0": "painting/xiaoyue_2_tex",
-      "1": "painting/xiaoyue_2"
+      "1": "painting/xiaoyue_2_rw_tex",
+      "2": "painting/xiaoyue_2_bj1_tex",
+      "3": "painting/xiaoyue_2"
     }
   },
   "xiaoyue_3": {

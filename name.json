@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "generated_at": "2026-12-24T01:05:02.784147",
+    "generated_at": "2026-12-24T09:45:24.850573",
     "taxonomy": {
       "nation": [
         {
@@ -1343,6 +1343,24 @@
         "painting/fage_2_hx_tex",
         "painting/fage_2_hx",
         "painting/fage_2"
+      ]
+    },
+    {
+      "name": "专属特派服务",
+      "painting": "fage_3",
+      "ship_group": "10233",
+      "nation": 1,
+      "nation_name": "白鹰",
+      "rarity": 5,
+      "rarity_name": "超稀有",
+      "ship_type": 2,
+      "ship_type_name": "轻巡",
+      "res_list": [
+        "painting/fage_3_tex",
+        "painting/fage_3_rw_tex",
+        "painting/fage_3_n_rw_tex",
+        "painting/fage_3_n",
+        "painting/fage_3"
       ]
     },
     {
@@ -19013,6 +19031,8 @@
       "ship_type_name": "驱逐",
       "res_list": [
         "painting/xiaoyue_2_tex",
+        "painting/xiaoyue_2_rw_tex",
+        "painting/xiaoyue_2_bj1_tex",
         "painting/xiaoyue_2"
       ]
     },
@@ -33891,6 +33911,25 @@
       ]
     },
     {
+      "name": "受缚的幻梦",
+      "painting": "aersasi_4",
+      "ship_group": "80503",
+      "nation": 8,
+      "nation_name": "自由鸢尾",
+      "rarity": 6,
+      "rarity_name": "海上传奇",
+      "ship_type": 5,
+      "ship_type_name": "战列",
+      "res_list": [
+        "painting/aersasi_4_tex",
+        "painting/aersasi_4_rw_tex",
+        "painting/aersasi_4_n_rw_tex",
+        "painting/aersasi_4_n",
+        "painting/aersasi_4_bj1_tex",
+        "painting/aersasi_4"
+      ]
+    },
+    {
       "name": "凯旋",
       "painting": "kaixuan",
       "ship_group": "80101",
@@ -41669,6 +41708,33 @@
       ]
     },
     {
+      "name": "独享偏爱",
+      "painting": "waerpalaisuo_3",
+      "ship_group": "129901",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/waerpalaisuo_3_tex",
+        "painting/waerpalaisuo_3_rw_tex",
+        "painting/waerpalaisuo_3_rw_hx_tex",
+        "painting/waerpalaisuo_3_n_rw_tex",
+        "painting/waerpalaisuo_3_n_rw_hx_tex",
+        "painting/waerpalaisuo_3_n_hx",
+        "painting/waerpalaisuo_3_n_bj_tex",
+        "painting/waerpalaisuo_3_n_bj_hx_tex",
+        "painting/waerpalaisuo_3_n",
+        "painting/waerpalaisuo_3_hx_tex",
+        "painting/waerpalaisuo_3_hx",
+        "painting/waerpalaisuo_3_bj_hx_tex",
+        "painting/waerpalaisuo_3_bj1_tex",
+        "painting/waerpalaisuo_3"
+      ]
+    },
+    {
       "name": "格里芬",
       "painting": "gelifen",
       "ship_group": "20115",
@@ -41932,6 +41998,31 @@
       ]
     },
     {
+      "name": "寻觅秘密的兔女郎",
+      "painting": "dengken_2",
+      "ship_group": "29906",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/dengken_2_tex",
+        "painting/dengken_2_rw_tex",
+        "painting/dengken_2_rw_hx_tex",
+        "painting/dengken_2_n_tex",
+        "painting/dengken_2_n_rw_tex",
+        "painting/dengken_2_n_rw_hx_tex",
+        "painting/dengken_2_n_hx_tex",
+        "painting/dengken_2_n_hx",
+        "painting/dengken_2_n",
+        "painting/dengken_2_hx_tex",
+        "painting/dengken_2_hx",
+        "painting/dengken_2"
+      ]
+    },
+    {
       "name": "天津风",
       "painting": "tianjinfeng",
       "ship_group": "30119",
@@ -42105,6 +42196,25 @@
         "painting/gaoliang_n_rw_tex",
         "painting/gaoliang_n",
         "painting/gaoliang"
+      ]
+    },
+    {
+      "name": "新巢，对饮，不眠夜",
+      "painting": "gaoliang_2",
+      "ship_group": "39908",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/gaoliang_2_tex",
+        "painting/gaoliang_2_rw_tex",
+        "painting/gaoliang_2_n_rw_tex",
+        "painting/gaoliang_2_n",
+        "painting/gaoliang_2_bj1_tex",
+        "painting/gaoliang_2"
       ]
     },
     {
@@ -42333,6 +42443,24 @@
         "painting/makesi_hx",
         "painting/makesi_bj_tex",
         "painting/makesi"
+      ]
+    },
+    {
+      "name": "宝藏与守护之龙",
+      "painting": "makesi_2",
+      "ship_group": "49911",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/makesi_2_tex",
+        "painting/makesi_2_rw_tex",
+        "painting/makesi_2_n_rw_tex",
+        "painting/makesi_2_n",
+        "painting/makesi_2"
       ]
     },
     {
@@ -42725,6 +42853,24 @@
         "painting/baofengyu_n_rw_tex",
         "painting/baofengyu_n",
         "painting/baofengyu"
+      ]
+    },
+    {
+      "name": "兔女郎的秘密空间",
+      "painting": "baofengyu_2",
+      "ship_group": "89905",
+      "nation": null,
+      "nation_name": "其他",
+      "rarity": null,
+      "rarity_name": "其他",
+      "ship_type": null,
+      "ship_type_name": "其他",
+      "res_list": [
+        "painting/baofengyu_2_tex",
+        "painting/baofengyu_2_rw_tex",
+        "painting/baofengyu_2_n_rw_tex",
+        "painting/baofengyu_2_n",
+        "painting/baofengyu_2"
       ]
     },
     {
